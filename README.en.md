@@ -1,0 +1,131 @@
+# Lies of P — Enemy and Item Randomizer
+
+![Randomizer main window](screen/main.jpg)
+
+Software for shuffling enemies, bosses and items in the current version of **Lies of P**.
+
+- Correct operation has been tested starting from game version **1.13.1.0** and continues to be verified on all subsequent versions from Steam.
+- Shuffling is supported in the **DLC**.
+- All weapons — regular and special — can be combined with each other
+- Scaling of replacement mob and boss stats per chapter — the formulas are derived from the original game's values, balancing work is still ongoing
+
+> Running requires **.NET 10 Desktop Runtime (x64)** — [download](https://dotnet.microsoft.com/download/dotnet/10.0).
+
+---
+
+## ❤️ Support the project
+
+The best support is to play through the game with the randomizer and give feedback:
+
+- reports of **bugs** and softlocks;
+- notes on **balance** and any **difficulties** you run into;
+- simply your **general impressions** — what worked and what should be fixed, maybe it was too hard for you or, on the contrary, too easy.
+
+<table>
+  <tr>
+    <td><img src="screen/1.jpg" alt="Screenshot 1" width="400"></td>
+    <td><img src="screen/2.jpg" alt="Screenshot 2" width="400"></td>
+  </tr>
+  <tr>
+    <td><img src="screen/3.jpg" alt="Screenshot 3" width="400"></td>
+    <td><img src="screen/4.jpg" alt="Screenshot 4" width="400"></td>
+  </tr>
+</table>
+
+---
+
+## 📖 How to use
+
+1. **Specify the path to the game folder.** For the Steam version this is usually:
+   ```text
+   D:\SteamLibrary\steamapps\common\Lies of P
+   ```
+2. **Choose the settings you need.**
+3. **Create the files for shuffling.**
+4. **Validate the list.**
+5. **Create the randomizer pak** — the final file will be assembled and placed in the correct folder.
+6. **Just in case, run the validation once more** — part of the data is verified against the already generated file.
+
+If the validator reports no errors — you can start a new adventure. You set the level of desired pain yourself.
+
+---
+
+## ⚙️ Settings
+
+| Setting | What it does |
+|---|---|
+| **Shuffle starting weapon** | **Yes** — the handle and blade of the starting weapon are chosen randomly; **No** — the vanilla set remains. |
+| **Allow NG+ items** | **Yes** — upgraded (+1/+2/+3) versions of items may end up in the replacement pool; **No** — only first-playthrough items. |
+| **Replace collectibles with useful items** | **Yes** — collectible item slots (notes, books, memos, etc.) are filled with useful items (amulets, frames, consumables, etc.) |
+| **How to shuffle enemies** | **Keep enemy type** — replacement happens within the same rank (elite with elite, mini-bosses with mini-bosses, etc.); **Everything with everything** — regular enemies, mini-bosses and elites share one common pool. **Bosses with bosses** and **NPC fights** are shuffled only among themselves in any mode. |
+| **Weapon enhancement stone drop chance, %** | Chance of an additional enhancement stone drop from an enemy. The specified percentage of mobs will be given a chance to drop a weapon enhancement stone |
+| **Weapon drop chance, %** | Weapon drop chance. The specified percentage of enemies will be given a chance to drop the handle or blade of a random weapon |
+| **Important items at key checks** | Place quartz, reusable grindstones, boss souls, etc. at key checks — butterflies, chests, safes |
+| **Reduce fights between mobs** | Don't place mobs from factions that attack each other next to each other — puppets and carcasses, etc. Fewer fights, but they are still there |
+---
+
+## 🎚 Recommended presets
+
+### A bit more varied and not much harder
+
+| Setting | Value |
+|---|---|
+| Allow NG+ items | **Yes** |
+| Replace collectibles with useful items | **Yes** |
+| How to shuffle enemies | **Keep enemy type** |
+
+> This kind of shuffling will make it a little easier to gather parts for upgrading defense, give a bit more ergo and consumables, but it will be far from an easy stroll.
+
+### The toughest option
+
+| Setting | Value |
+|---|---|
+| Allow NG+ items | **No** |
+| Replace collectibles with useful items | **No** |
+| How to shuffle enemies | **Everything with everything** |
+| Elites instead of mobs | **from 5%** |
+
+> You won't be able to find NG+ armor — even on a first playthrough, try finding it. Enemies won't let you kill them just like that, and their combinations can make you suffer. Choose this only if you're ready for the risk: I can't guarantee the game will be completable with this choice. Even 5% elites instead of regular mobs will make the playthrough significantly harder, and it won't always be possible to just run past them
+
+---
+
+## ⚠️ Unresolved issues
+
+- **Parade Master's arena** — if the enemy didn't appear immediately, walk to the other end of the arena and re-enter: on the next appearance the replacement will become active.
+- **Victor's first phase, Swamp Monster's spawn and the Sorrowful Ruin Keeper** — outside their arena they can't die, so you won't see them as a replacement for anyone. Don't worry — I picked worthy candidates so you won't get bored.
+- **Veronique and Lumacchio** — they haven't been correctly replaced yet due to the dialogues with them, so they stay in their places.
+- **Black Rabbit Brotherhood** — the second encounter stays in its place.
+- **Bridge before the cathedral** - no matter how I shuffle, the set of enemies there is terrible. Don't be scared, they can all be killed, but it will be a struggle
+
+---
+
+Otherwise the game with shuffling can be completed without needing to disable the randomizer — all key items will be given when they should be. Nevertheless, alone I physically can't catch all cases of bugs or softlocks; if you encounter one — write me a private message.
+
+Quest items and quartz in shops are not shuffled - this is needed to preserve an adequate leveling balance
+
+I deliberately limited the shuffling of large-denomination ergo so that players don't get too much ergo early in the game. According to my testing, in the randomizer I reached key points at roughly the same character level as in the vanilla version. With weapons - it all depends on luck, sometimes half the game goes by with an unupgraded weapon - there were no first enhancement stones anywhere, and sometimes by chapter 3-4 I had already found enough stones in the locations.
+
+## 🛠 Manual replacement
+
+In case of a softlock or if you want to test something — there is a **manual replacement section**. You can replace a specific enemy, boss, or a specific item. It's handy for experiments or in softlock cases, so you don't have to do the shuffling again.
+
+---
+
+## 📝 Changelog
+
+The full list of changes by version is in [`CHANGELOG.md`](CHANGELOG.md). Current version — **0.9.5-rc**.
+
+---
+
+## 📬 Feedback
+
+Project news, discussions and bug reports — in the randomizer's Telegram channel: [t.me/lies_of_p_enemy_and_item_random](https://t.me/lies_of_p_enemy_and_item_random).
+
+---
+
+## 🙏 Acknowledgements
+
+- [Lorian](https://www.youtube.com/@LoriantheEldenPrince) — for the test public playthrough and ideas on how to fix Arlecchino.
+- [merl1n](https://www.youtube.com/@merl1n389) — for ideas on how to fix Arlecchino and the hint on how enemy scaling should correctly work.
+
+> Inspired by the [FiendBusa/LiesOfPEnemyRandomizer](https://github.com/FiendBusa/LiesOfPEnemyRandomizer) repository — thanks to the author, I borrowed some solutions.
