@@ -2,6 +2,9 @@
 
 Version format: `MAJOR.MINOR.PATCH[-beta]`.
 
+## 1.0.0
+Small fixes and preparation for release
+
 ## 0.9.5-rc
 
 ### New settings
