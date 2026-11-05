@@ -1,147 +1,146 @@
-# Lies of P — Рандомайзер врагов и предметов
+# Lies of P — Enemy and Item Randomizer
 
-![Главное окно рандомайзера](screen/main.jpg)
+![Randomizer main window](screen/main.jpg)
 
-Леди и джентельмены, позвольте представить вашему вниманию рандомайзер для Lies Of P с поддержкой dlc, перемешивания врагов, предметов, навыков лезвия и рукоятей, а так же навыков P-Organ. 
-Протестирован  на версии игры от 1.13.1 и более новых.
+Ladies and gentlemen, allow me to present to your attention a randomizer for Lies of P with DLC support, shuffling of enemies, items, blade and handle skills, as well as P-Organ skills. 
+Tested on game version 1.13.1 and newer.
 
-Я переработал скейлы противников - теперь их здоровье, урон и остальные показатели соответствуют главе, в которую они попали. Перемешанное оружие, навыки лезвия и рукоятей и P-Organ полностью меняют привычный геймплей и заставляют каждый раз адаптировать билд под то что найдется. Так же из важного - пофикшено поведение второй фазы Арлекино на чужих аренах, теперь он не вылетает за ее пределы и его нормально можно убить
+I reworked enemy scaling — now their health, damage and other stats match the chapter they ended up in. Shuffled weapons, blade and handle skills and the P-Organ completely change the familiar gameplay and force you to adapt your build to whatever you find each time. Also important — the behavior of Arlecchino's second phase on foreign arenas has been fixed, now he doesn't fly outside the arena and can be killed normally
 
-- Корректная работа протестирована начиная с версии игры **1.13.1.0** и продолжает проверяться на всех последующих версиях из Steam.
-- Поддерживается перемешивание в **DLC**.
-- Все оружие - обычное и особое - можно комбинировать между собой
+- Correct operation has been tested starting from game version **1.13.1.0** and continues to be verified on all subsequent versions from Steam.
+- Shuffling is supported in the **DLC**.
+- All weapons — regular and special — can be combined with each other
 
-> Для запуска требуется **.NET 10 Desktop Runtime (x64)** — [скачать](https://dotnet.microsoft.com/download/dotnet/10.0).
+> Running requires **.NET 10 Desktop Runtime (x64)** — [download](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 ---
 
-## ❤️ Поддержать проект
+## ❤️ Support the project
 
-Лучшая поддержка — пройти игру с рандомайзером и дать обратную связь:
+The best support is to play through the game with the randomizer and give feedback:
 
-- сообщения о **багах** и софтлоках;
-- замечания по **балансу** и по возникшим **сложностям**;
-- просто **общие впечатления** — что зашло, а что стоит поправить, вдруг вам было слишком сложно или наоборот, слишком легко.
-Если хотите поддержать проект материально — можно отправить донат: [DonationAlerts](https://www.donationalerts.com/r/krwork3d)
+- reports of **bugs** and softlocks;
+- notes on **balance** and any **difficulties** you run into;
+- simply your **general impressions** — what worked and what should be fixed, maybe it was too hard for you or, on the contrary, too easy.
+If you'd like to support the project financially — you can send a donation: [DonationAlerts](https://www.donationalerts.com/r/krwork3d)
 
 <table>
   <tr>
-    <td><img src="screen/1.jpg" alt="Скриншот 1" width="400"></td>
-    <td><img src="screen/2.jpg" alt="Скриншот 2" width="400"></td>
+    <td><img src="screen/1.jpg" alt="Screenshot 1" width="400"></td>
+    <td><img src="screen/2.jpg" alt="Screenshot 2" width="400"></td>
   </tr>
   <tr>
-    <td><img src="screen/3.jpg" alt="Скриншот 3" width="400"></td>
-    <td><img src="screen/4.jpg" alt="Скриншот 4" width="400"></td>
+    <td><img src="screen/3.jpg" alt="Screenshot 3" width="400"></td>
+    <td><img src="screen/4.jpg" alt="Screenshot 4" width="400"></td>
   </tr>
 </table>
 
 ---
 
-## 📖 Как пользоваться
+## 📖 How to use
 
-Важно - для корректной работы желательна свежая версия без установленных модов. Пока что выявлены конфликты с другими рандомайзерами, а так же с Архипелагом. 
+Important — for correct operation a fresh version without installed mods is desirable. So far, conflicts have been identified with other randomizers, as well as with Archipelago. 
 
-1. Нужен **.NET 10 Desktop Runtime (x64)** — [dotnet.microsoft.com/download/dotnet/10.0](https://dotnet.microsoft.com/download/dotnet/10.0).
-2. Указать путь к папке игры. Для Steam обычно `...\steamapps\common\Lies of P`.
-3. Выбрать настройки.
-4. Нажать «Создать файл для перемешивания».
-5. Нажать «Создать pak с рандомом». Мод соберётся и ляжет в `Paks/~mods`.
-6. Нажать "Проверить валидность" - списки для перемешивания будут проверены на проходимость и соответствие настройкам, pak будет проверен что в него все записалось
+1. You need **.NET 10 Desktop Runtime (x64)** — [dotnet.microsoft.com/download/dotnet/10.0](https://dotnet.microsoft.com/download/dotnet/10.0).
+2. Specify the path to the game folder. For Steam it is usually `...\steamapps\common\Lies of P`.
+3. Choose the settings.
+4. Click "Create file for shuffling".
+5. Click "Create randomizer pak". The mod will be assembled and placed in `Paks/~mods`.
+6. Click "Validate" - the lists for shuffling will be checked for completability and compliance with the settings, the pak will be checked that everything was written into it
 
-Перед первым запуском стоит сохранить копию сейвов.
+Before the first launch, it's worth saving a backup copy of your saves.
 
-Как быстро проверить корректность установки:
+How to quickly check that the installation is correct:
 
-- Начните новую игру
-- Дойдите до точки где получаете стартовое оружие
-- Если ставили настройку "Перемешивать навыки лезвий и рукоятей" - посмотрите что они изменились на глефе
-- Посмотрите что стартовое оружие отличается
+- Start a new game
+- Reach the point where you get the starting weapon
+- If you enabled the "Shuffle blade and handle skills" setting - check that they have changed on the glaive
+- Check that the starting weapon is different
 
-Если у вас наблюдаются краши - проверьте что нет других модов, можете проверить целостность файлов игры через Steam. После проверки повторите пункты 5 и 6 - краши должны исчезнуть
+If you experience crashes - check that there are no other mods, you can verify the integrity of the game files via Steam. After verification, repeat steps 5 and 6 - the crashes should disappear
 
 ---
 
-## ⚙️ Настройки
+## ⚙️ Settings
 
-| Настройка | Что делает |
+| Setting | What it does |
 |---|---|
-| Перемешивать стартовое оружие | Случайные три рукояти и три клинка на старте |
-| Разрешить предметы с NG+ | Да — в замены попадают усиленные версии +1/+2/+3 из ng+; Нет — только предметы первого прохождения. Включенная опция облегчает прохождение - можно найти крепкие элементы брони уже на старте |
-| Заменять коллекционку полезными предметами | Слоты записок и книг заполняются полезным лутом, облегчает прохождение за счет большего количества найденных расходников |
-| Как перемешивать врагов | Сохранять тип врага / всех со всеми |
-| Элитка вместо части мобов, % | Доля обычных мобов, заменяемых элитой |
-| Шанс выпадения камня заточки, % | Указанному проценту мобов в дроп добавится шанс камня для заточки |
-| Шанс выпадения оружия, % | Указанному проценту мобов в дроп добавится шанс на рукоять или клинок |
-| Важные предметы на ключевых чеках | Кварц, точилки, души боссов — в сундуках, сейфах, в бабочках |
-| Уменьшить драки между мобами | Не ставить враждующие фракции рядом |
-| Перемешивать навыки оружия | Fable Arts рукоятей и клинков |
-| Перемешивать навыки Сердца П | Кварцевые эффекты |
-| Перемешивать кварц | Кварц становится обычным предметом и участвует в раскладке |
+| Shuffle starting weapon | Random three handles and three blades at the start |
+| Allow NG+ items | Yes — replacements include upgraded +1/+2/+3 versions from NG+; No — only first-playthrough items. Enabling this option makes the playthrough easier - you can find sturdy armor pieces right from the start |
+| Replace collectibles with useful items | Slots of notes and books are filled with useful loot, making the playthrough easier thanks to a greater number of consumables found |
+| How to shuffle enemies | Keep enemy type / everything with everything |
+| Elites instead of some mobs, % | Share of regular mobs replaced by elites |
+| Weapon enhancement stone drop chance, % | The specified percentage of mobs will have a chance of an enhancement stone added to their drop |
+| Weapon drop chance, % | The specified percentage of mobs will have a chance of a handle or blade added to their drop |
+| Important items at key checks | Quartz, grindstones, boss souls — in chests, safes, in butterflies |
+| Reduce fights between mobs | Don't place hostile factions next to each other |
+| Shuffle weapon skills | Fable Arts of handles and blades |
+| Shuffle P-Organ skills | Quartz effects |
+| Shuffle quartz | Quartz becomes a regular item and participates in the placement |
 ---
 
-## 🎚 Рекомендуемые варианты
+## 🎚 Recommended presets
 
-### Чуть разнообразнее и не сильно сложнее
+### A bit more varied and not much harder
 
-| Настройка | Значение |
+| Setting | Value |
 |---|---|
-| Разрешить предметы в NG+ | **Да** |
-| Заменять коллекционку полезными предметами | **Да** |
-| Как перемешивать врагов | **Сохранять тип врага** |
+| Allow NG+ items | **Yes** |
+| Replace collectibles with useful items | **Yes** |
+| How to shuffle enemies | **Keep enemy type** |
 
-> Такое перемешивание позволит чуть проще собрать запчасти для повышения защиты, даст чуть больше эрго и расходников, но будет далеко не лёгкой прогулкой.
+> This kind of shuffling will make it a little easier to gather parts for upgrading defense, give a bit more ergo and consumables, but it will be far from an easy stroll.
 
-### Наиболее жёсткий вариант
+### The toughest option
 
-| Настройка | Значение |
+| Setting | Value |
 |---|---|
-| Разрешить предметы в NG+ | **Нет** |
-| Заменять коллекционку полезными предметами | **Нет** |
-| Как перемешивать врагов | **Всех со всеми** |
-| Элитка меньше мобов | **от 5%** |
+| Allow NG+ items | **No** |
+| Replace collectibles with useful items | **No** |
+| How to shuffle enemies | **Everything with everything** |
+| Elites instead of mobs | **from 5%** |
 
-> Нельзя будет найти броню из NG+ — даже с первого прохождения попробуйте найдите. Враги не дадут просто так себя убить, а их комбинации могут заставить страдать. Выбирайте только если готовы к риску: я не могу гарантировать, что игра будет проходима с таким выбором. Даже 5% элиток вместо обычных мобов усложнят прохождение и даже пробежать мимо не всегда получится
-
----
-
-## ⚠️ Нерешённые проблемы
-
-- **Арена командующего парадом** — если враг не появился сразу, дойдите до другого конца арены и перезайдите: в следующее появление замена станет активной.
-- **Первая стадия Виктора, детёныш болотной твари и Скорбный Хранитель Руин** — вне своей арены они не могут умереть, поэтому вы не увидите их как замену кому-то. Не переживайте — я выбрал достойных кандидатов, чтобы вы не заскучали.
-- **Вероник и Люммакио** — пока не удалось корректно заменить из-за диалогов с ними, остаются на своих местах.
-- **Братство чёрных кроликов** — вторая встреча остаются на своем месте из-за скрипта открытия гроба старшего.
-- **Мост перед собором** - как бы я ни перемешивал, набор врагов там ужасен. Не пугайтесь, их всех можно убить, но помучаться придется
+> You won't be able to find NG+ armor — even on a first playthrough, try finding it. Enemies won't let you kill them just like that, and their combinations can make you suffer. Choose this only if you're ready for the risk: I can't guarantee the game will be completable with this choice. Even 5% elites instead of regular mobs will make the playthrough harder, and it won't always be possible to just run past them
 
 ---
 
-В остальном игру с перемешиванием можно пройти без необходимости отключать рандомайзер — все ключевые предметы выдадутся когда положено. Тем не менее, один я не могу физически отловить все случаи багов или софтлоков; если встретите такой — напишите в личку.
+## ⚠️ Unresolved issues
 
-Квестовые предметы и кварц в магазинах не перемешиваются - нужно для сохранения адекватного баланса прокачки
-
-Я специально ограничил перемешивание эрго крупного номинала чтоб игроки не получили слишком много эрго в начале игры. По результатам моих тестирований я добирался в рандомайзере до ключевых точек примерно с тем же уровнем персонажа что и в ванильной версии. С оружием - все зависит от удачи, иногда пол игры оружие без усиления - нигде не было первых камней для заточки, а иногда к 3-4 главе уже находил на локациях достаточно камней. 
-
-## 🛠 Ручная замена
-
-На случай софтлока или если захотите потестировать — есть **раздел ручной замены**. Вы можете заменить конкретного врага, босса или конкретный предмет. Пригодится для экспериментов или в случаях софтлока, чтобы не делать перемешивание заново.
+- **Parade Master's arena** — if the enemy didn't appear immediately, walk to the other end of the arena and re-enter: on the next appearance the replacement will become active.
+- **Victor's first phase, Swamp Monster's spawn and the Sorrowful Ruin Keeper** — outside their arena they can't die, so you won't see them as a replacement for anyone. Don't worry — I picked worthy candidates so you won't get bored.
+- **Veronique and Lumacchio** — they haven't been correctly replaced yet due to the dialogues with them, so they stay in their places.
+- **Black Rabbit Brotherhood** — the second encounter stays in its place due to the script that opens the elder's coffin.
+- **Bridge before the cathedral** - no matter how I shuffle, the set of enemies there is terrible. Don't be scared, they can all be killed, but it will be a struggle
 
 ---
 
-## 📝 История изменений
+Otherwise the game with shuffling can be completed without needing to disable the randomizer — all key items will be given when they should be. Nevertheless, alone I physically can't catch all cases of bugs or softlocks; if you encounter one — write me a private message.
 
-Полный список изменений по версиям — в [`CHANGELOG.md`](CHANGELOG.md)
+Quest items and quartz in shops are not shuffled - this is needed to preserve an adequate leveling balance
+
+I deliberately limited the shuffling of large-denomination ergo so that players don't get too much ergo early in the game. According to my testing, in the randomizer I reached key points at roughly the same character level as in the vanilla version. With weapons - it all depends on luck, sometimes half the game goes by with an unupgraded weapon - there were no first enhancement stones anywhere, and sometimes by chapter 3-4 I had already found enough stones in the locations. 
+
+## 🛠 Manual replacement
+
+In case of a softlock or if you want to test something — there is a **manual replacement section**. You can replace a specific enemy, boss, or a specific item. It's handy for experiments or in softlock cases, so you don't have to do the shuffling again.
 
 ---
 
-## 📬 Обратная связь
+## 📝 Changelog
 
-Новости проекта, обсуждения и сообщения о багах — в телеграм-канале рандомайзера: [t.me/lies_of_p_enemy_and_item_random](https://t.me/lies_of_p_enemy_and_item_random).
+The full list of changes by version is in [`CHANGELOG.md`](CHANGELOG.md)
 
 ---
 
-## 🙏 Благодарности
+## 📬 Feedback
 
-- [Lorian](https://www.youtube.com/@LoriantheEldenPrince) — за тестовое публичное прохождение и идеи, как починить Арлекино.
-- [merl1n](https://www.youtube.com/@merl1n389) — за тестовое публичное прохождение, за идеи, как починить Арлекино, и подсказку, как корректно должны работать скейлы врагов.
+Project news, discussions and bug reports — in the randomizer's Telegram channel: [t.me/lies_of_p_enemy_and_item_random](https://t.me/lies_of_p_enemy_and_item_random).
 
-> Вдохновлено репозиторием [FiendBusa/LiesOfPEnemyRandomizer](https://github.com/FiendBusa/LiesOfPEnemyRandomizer) — спасибо автору, подсматривал некоторые решения.
+---
 
+## 🙏 Acknowledgements
+
+- [Lorian](https://www.youtube.com/@LoriantheEldenPrince) — for the test public playthrough and ideas on how to fix Arlecchino.
+- [merl1n](https://www.youtube.com/@merl1n389) — for the test public playthrough, for ideas on how to fix Arlecchino, and the hint on how enemy scaling should correctly work.
+
+> Inspired by the [FiendBusa/LiesOfPEnemyRandomizer](https://github.com/FiendBusa/LiesOfPEnemyRandomizer) repository — thanks to the author, I borrowed some solutions.

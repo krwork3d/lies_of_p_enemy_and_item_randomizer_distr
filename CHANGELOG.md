@@ -1,43 +1,43 @@
-# История изменений
+# Changelog
 
-Формат версий: `MAJOR.MINOR.PATCH[-beta]`.
+Version format: `MAJOR.MINOR.PATCH[-beta]`.
 
 ## 1.0.0
-Мелкие правки и подготовка к релизу
+Small fixes and preparation for release
 
 ## 0.9.5-rc
 
-### Новые настройки
+### New settings
 
-- **Ключевые чеки** — настройка «Важные предметы на ключевых чеках»: включение и отключение раскладки важных предметов по ключевым точкам.
-- **Перемешивание кварца** — отдельная настройка перемешивания кварца между точками мира.
-- **Уменьшить драки между мобами** — настройка для снижения частоты драк между обычными мобами.
+- **Key checks** — the "Important items at key checks" setting: enabling and disabling the placement of important items at key points.
+- **Quartz shuffling** — a separate setting for shuffling quartz between world points.
+- **Reduce fights between mobs** — a setting to lower the frequency of fights between regular mobs.
 
-### Изменения механики перемешивания
+### Shuffling mechanics changes
 
-- **Ключевые чеки** — добавлен список ключевых чеков и правила того, что на них может лежать.
-- **Кварц на ключевых чеках** — кварц раскладывается на ключевые чеки в количестве 20 штук, с учётом недоступности части кварца.
-- **Список рандомизируемых врагов расширен** — перемешивается больше врагов за счёт правок `enemy_exclusions`.
-- **Старший Чёрный кролик снова босс** — старший из братьев Чёрного кролика снова босс, при этом первую встречу можно рандомить.
-- **Кукла Маркионы** — больше не рандомится как мини-босс.
-- **Классификация врагов и раскладка предметов** — пересмотрены классификация врагов и раскладка предметов.
-- **Борьба со спекуляцией** — ограничено попадание спекулятивных предметов в пул перемешивания (`item_exclusions`).
+- **Key checks** — added a list of key checks and rules for what can be placed on them.
+- **Quartz at key checks** — quartz is placed at key checks in the amount of 20 pieces, taking into account that part of the quartz is unavailable.
+- **Expanded list of randomized enemies** — more enemies are shuffled thanks to `enemy_exclusions` tweaks.
+- **Elder Black Rabbit is a boss again** — the eldest of the Black Rabbit brothers is a boss again, while the first encounter can be randomized.
+- **Markiona's puppet** — no longer randomized as a mini-boss.
+- **Enemy classification and item placement** — enemy classification and item placement have been revised.
+- **Fighting speculation** — limited speculative items getting into the shuffling pool (`item_exclusions`).
 
-### Интерфейс
+### Interface
 
-- **Правки интерфейса** — обновлены элементы настроек под новые параметры.
+- **Interface tweaks** — settings elements updated for the new parameters.
 
 ## 0.9.3-beta
 
-### Исправления
+### Fixes
 
-- **Арлекино** — исправлено поведение: больше не вылетает за пределы арены.
-- **Дроп одинаковых оружейных рукоятей** — устранено дублирование одинаковых оружейных рукоятей, выпадавших с группы мобов.
+- **Arlecchino** — fixed behavior: he no longer flies outside the arena.
+- **Duplicate weapon handle drops** — fixed duplication of identical weapon handles dropped from a group of mobs.
 
-### Изменения баланса
+### Balance changes
 
-- **Режим «Всех со всеми»** — теперь сложнее: часть обычных врагов заменяется элитными.
+- **"Everything with everything" mode** — now harder: some regular enemies are replaced with elite ones.
 
-### Изменения механики перемешивания
+### Shuffling mechanics changes
 
-- **Подмена врагов с ключевым дропом** — снята часть ограничений, перемешивается больше врагов (например, Искупительница). Замена Выжившего выдаёт жест «Обещание Гвардейца».
+- **Replacing enemies with key drops** — some restrictions removed, more enemies are shuffled (for example, the Redeemer). Replacing the Survivor grants the "Guardian's Promise" gesture.
