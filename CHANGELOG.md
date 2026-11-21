@@ -2,6 +2,11 @@
 
 Version format: `MAJOR.MINOR.PATCH[-beta]`.
 
+## 1.0.2
+- Fixed a bug with application language selection
+- Interface tweaks to make things more convenient
+- Added a button to disable the randomizer
+
 ## 1.0.0
 Small fixes and preparation for release
 

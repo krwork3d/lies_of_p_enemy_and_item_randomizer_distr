@@ -1,6 +1,7 @@
 # Lies of P — Enemy and Item Randomizer
 
 ![Randomizer main window](screen/main.jpg)
+![interface](screen/interface.png)
 
 Ladies and gentlemen, allow me to present to your attention a randomizer for Lies of P with DLC support, shuffling of enemies, items, blade and handle skills, as well as P-Organ skills. 
 Tested on game version 1.13.1 and newer.
