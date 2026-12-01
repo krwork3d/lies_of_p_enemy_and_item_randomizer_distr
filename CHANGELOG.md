@@ -2,6 +2,15 @@
 
 Version format: `MAJOR.MINOR.PATCH[-beta]`.
 
+## 1.0.3
+- Update check
+- Auto-upgrade of found weapons - optional setting
+- Auto-equip of weapons, amulets and armor elements - optional setting
+- Random seeds exposed in the interface
+- Weapons can end up not only where there was already a weapon
+- English language - fixes in reports and in the interface
+- Settings presets
+
 ## 1.0.2
 - Fixed a bug with application language selection
 - Interface tweaks to make things more convenient

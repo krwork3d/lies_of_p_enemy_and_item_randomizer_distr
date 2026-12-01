@@ -3,7 +3,7 @@
 ![Randomizer main window](screen/main.jpg)
 ![interface](screen/interface.png)
 
-Ladies and gentlemen, allow me to present to your attention a randomizer for Lies of P with DLC support, shuffling of enemies, items, blade and handle skills, as well as P-Organ skills. 
+Ladies and gentlemen, allow me to present to your attention a randomizer for Lies of P with DLC support, shuffling of enemies, items, blade and handle skills, as well as P-Organ skills.
 Tested on game version 1.13.1 and newer.
 
 I reworked enemy scaling — now their health, damage and other stats match the chapter they ended up in. Shuffled weapons, blade and handle skills and the P-Organ completely change the familiar gameplay and force you to adapt your build to whatever you find each time. Also important — the behavior of Arlecchino's second phase on foreign arenas has been fixed, now he doesn't fly outside the arena and can be killed normally
@@ -13,6 +13,8 @@ I reworked enemy scaling — now their health, damage and other stats match the 
 - All weapons — regular and special — can be combined with each other
 
 > Running requires **.NET 10 Desktop Runtime (x64)** — [download](https://dotnet.microsoft.com/download/dotnet/10.0).
+
+> Auto-upgrade, auto-equip and future features require **UE4SS** — [download](https://www.nexusmods.com/liesofp/mods/259).
 
 ---
 
@@ -40,14 +42,17 @@ If you'd like to support the project financially — you can send a donation: [D
 
 ## 📖 How to use
 
-Important — for correct operation a fresh version without installed mods is desirable. So far, conflicts have been identified with other randomizers, as well as with Archipelago. 
+Important — for correct operation a fresh version without installed mods is desirable. So far, conflicts have been identified with other randomizers, as well as with Archipelago.
+
+To use the functionality of auto-upgrading found weapons and auto-equip — install **UE4SS** — [download](https://www.nexusmods.com/liesofp/mods/259)
 
 1. You need **.NET 10 Desktop Runtime (x64)** — [dotnet.microsoft.com/download/dotnet/10.0](https://dotnet.microsoft.com/download/dotnet/10.0).
 2. Specify the path to the game folder. For Steam it is usually `...\steamapps\common\Lies of P`.
 3. Choose the settings.
-4. Click "Create file for shuffling".
-5. Click "Create randomizer pak". The mod will be assembled and placed in `Paks/~mods`.
-6. Click "Validate" - the lists for shuffling will be checked for completability and compliance with the settings, the pak will be checked that everything was written into it
+4. Update the seed number
+5. Click "Create file for shuffling".
+6. Click "Create randomizer pak". The mod will be assembled and placed in `Paks/~mods`, lua mods will be installed into the UE4SS folder
+7. Click "Validate" - the lists for shuffling will be checked for completability and compliance with the settings, the pak will be checked that everything was written into it
 
 Before the first launch, it's worth saving a backup copy of your saves.
 
@@ -78,30 +83,19 @@ If you experience crashes - check that there are no other mods, you can verify t
 | Shuffle weapon skills | Fable Arts of handles and blades |
 | Shuffle P-Organ skills | Quartz effects |
 | Shuffle quartz | Quartz becomes a regular item and participates in the placement |
+| Auto-upgrade weapons | Newly picked up weapons will be upgraded to the maximum level already present in the inventory |
+| Auto-equip | Picked up items will be equipped automatically - the weapon always goes into the first slot, an amulet into the first slot, the last one is removed, the rest shift, defense elements - frame, converter, etc. - go to their places |
 ---
 
 ## 🎚 Recommended presets
 
-### A bit more varied and not much harder
+The app has settings presets:
 
-| Setting | Value |
-|---|---|
-| Allow NG+ items | **Yes** |
-| Replace collectibles with useful items | **Yes** |
-| How to shuffle enemies | **Keep enemy type** |
+- **Easy** - weapon auto-upgrade enabled, important items will be at key checks, NG+ items allowed, notes and the like replaced with useful items
+- **Normal** - weapon auto-upgrade enabled, quartz is also shuffled, blade and handle skills and P-Organ skills are shuffled too, items can be anywhere, NG+ items allowed
+- **Hard** - auto-upgrade disabled, everything is shuffled, NG+ items are not given, items will be anywhere, blade and handle skills and P-Organ skills are shuffled
+- **French challenge** - a real challenge for the most desperate - you must complete the game without dying and defeat all bosses under the set conditions
 
-> This kind of shuffling will make it a little easier to gather parts for upgrading defense, give a bit more ergo and consumables, but it will be far from an easy stroll.
-
-### The toughest option
-
-| Setting | Value |
-|---|---|
-| Allow NG+ items | **No** |
-| Replace collectibles with useful items | **No** |
-| How to shuffle enemies | **Everything with everything** |
-| Elites instead of mobs | **from 5%** |
-
-> You won't be able to find NG+ armor — even on a first playthrough, try finding it. Enemies won't let you kill them just like that, and their combinations can make you suffer. Choose this only if you're ready for the risk: I can't guarantee the game will be completable with this choice. Even 5% elites instead of regular mobs will make the playthrough harder, and it won't always be possible to just run past them
 
 ---
 
@@ -119,7 +113,7 @@ Otherwise the game with shuffling can be completed without needing to disable th
 
 Quest items and quartz in shops are not shuffled - this is needed to preserve an adequate leveling balance
 
-I deliberately limited the shuffling of large-denomination ergo so that players don't get too much ergo early in the game. According to my testing, in the randomizer I reached key points at roughly the same character level as in the vanilla version. With weapons - it all depends on luck, sometimes half the game goes by with an unupgraded weapon - there were no first enhancement stones anywhere, and sometimes by chapter 3-4 I had already found enough stones in the locations. 
+I deliberately limited the shuffling of large-denomination ergo so that players don't get too much ergo early in the game. According to my testing, in the randomizer I reached key points at roughly the same character level as in the vanilla version. With weapons - it all depends on luck, sometimes half the game goes by with an unupgraded weapon - there were no first enhancement stones anywhere, and sometimes by chapter 3-4 I had already found enough stones in the locations.
 
 ## 🛠 Manual replacement
 
