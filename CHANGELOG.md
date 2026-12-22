@@ -2,6 +2,17 @@
 
 Version format: `MAJOR.MINOR.PATCH[-beta]`.
 
+## 1.1.0
+- Major refactoring for stability and fewer restrictions
+- "Random races" mode - progression items are placed in a special way across chapters, stargazers in chapter 11 are activated when a key item is found, and a small amount of large-denomination ergo is added for leveling up
+- You can unlock shortcuts in locations to speed up the playthrough
+- Fixed a crash with auto-equip and auto-upgrade enabled (thanks to Destitute, danejerus for testing, debugging and fixes)
+- Weapons can now be anywhere, not only where there was a weapon
+- Removed the "Shuffle quartz" setting - its amount, as in the vanilla game, will be spread across locations and enemies depending on the settings
+- Added a setting to specify the path to Lua mods, auto-equip and auto-upgrade no longer check whether they are enabled or not
+- In "Auto-upgrade" and "Auto-equip" an overlay for 2 minutes is added - it does nothing, it just shows that the mod is active
+- Fixed the operation of enemy shuffling modes
+
 ## 1.0.3
 - Update check
 - Auto-upgrade of found weapons - optional setting

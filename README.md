@@ -16,6 +16,10 @@ I reworked enemy scaling — now their health, damage and other stats match the 
 
 > Auto-upgrade, auto-equip and future features require **UE4SS** — [download](https://www.nexusmods.com/liesofp/mods/259).
 
+Setup and installation guide - [`auto_upgrade_install.md`](docs/auto_upgrade_install.md)
+
+Rules for item placement in random races mode - [`race.md`](docs/race.md)
+
 ---
 
 ## ❤️ Support the project
@@ -82,7 +86,6 @@ If you experience crashes - check that there are no other mods, you can verify t
 | Reduce fights between mobs | Don't place hostile factions next to each other |
 | Shuffle weapon skills | Fable Arts of handles and blades |
 | Shuffle P-Organ skills | Quartz effects |
-| Shuffle quartz | Quartz becomes a regular item and participates in the placement |
 | Auto-upgrade weapons | Newly picked up weapons will be upgraded to the maximum level already present in the inventory |
 | Auto-equip | Picked up items will be equipped automatically - the weapon always goes into the first slot, an amulet into the first slot, the last one is removed, the rest shift, defense elements - frame, converter, etc. - go to their places |
 ---
