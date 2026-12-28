@@ -106,9 +106,7 @@ The app has settings presets:
 
 - **Parade Master's arena** — if the enemy didn't appear immediately, walk to the other end of the arena and re-enter: on the next appearance the replacement will become active.
 - **Victor's first phase, Swamp Monster's spawn and the Sorrowful Ruin Keeper** — outside their arena they can't die, so you won't see them as a replacement for anyone. Don't worry — I picked worthy candidates so you won't get bored.
-- **Veronique and Lumacchio** — they haven't been correctly replaced yet due to the dialogues with them, so they stay in their places.
-- **Black Rabbit Brotherhood** — the second encounter stays in its place due to the script that opens the elder's coffin.
-- **Bridge before the cathedral** - no matter how I shuffle, the set of enemies there is terrible. Don't be scared, they can all be killed, but it will be a struggle
+- **Robber Weasel, Veronique and Lumacchio** — they haven't been correctly replaced yet due to the dialogues with them, so they stay in their places
 
 ---
 

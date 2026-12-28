@@ -2,6 +2,11 @@
 
 Version format: `MAJOR.MINOR.PATCH[-beta]`.
 
+## 1.2.0
+- Fixed Markiona - now she is with her puppet on foreign arenas!
+- Second encounter with the Black Rabbit Brotherhood - the Elder is now randomized!
+- Minor adjustments to item placement
+
 ## 1.1.0
 - Major refactoring for stability and fewer restrictions
 - "Random races" mode - progression items are placed in a special way across chapters, stargazers in chapter 11 are activated when a key item is found, and a small amount of large-denomination ergo is added for leveling up
